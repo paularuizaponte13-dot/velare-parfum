@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#790b32">
+  <meta name="description" content="Velaré Parfum: descubre perfumería árabe y encuentra la esencia que habla de ti.">
+  <title>Velaré Parfum | El arte del aroma eterno</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">EL ARTE DE DEJAR HUELLA <span>✦</span> DESCUBRE TU PRÓXIMA ESENCIA</div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Velaré Parfum, inicio"><span>VELARÉ</span><small>PARFUM</small></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav"><a href="#inicio">Inicio</a><a href="#catalogo">Catálogo</a><a href="#familias">Familias olfativas</a><a href="#nosotros">Nosotros</a><a href="#guia">Guía</a><a href="#contacto">Contacto</a></nav>
+    <div class="header-actions"><button class="icon-button" id="searchToggle" aria-label="Buscar">⌕</button><button class="icon-button bag-button" id="cartToggle" aria-label="Abrir carrito">♧ <span id="cartCount">0</span></button></div>
+  </header>
+  <div class="search-bar" id="searchBar"><input id="searchInput" type="search" placeholder="Busca una fragancia, una nota o una familia…" aria-label="Buscar fragancias"><button id="searchClose" aria-label="Cerrar búsqueda">×</button></div>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-image"><img src="assets/velare-home.png" alt="Presentación de la caja de regalo Velaré Parfum, negra con cinta verde y logotipo dorado"></div>
+      <div class="hero-copy"><p class="eyebrow">PERFUMERÍA ÁRABE · ESENCIA ETERNA</p><h1>El arte del<br><em>aroma eterno.</em></h1><p class="hero-description">Fragancias con carácter, profundidad y personalidad. Encuentra ese aroma que habla de ti y convierte cada momento en un recuerdo.</p><a class="button button-dark" href="#catalogo">Explorar colección <span>↗</span></a><p class="hero-note">Una presencia que permanece.</p></div>
+      <div class="hero-caption">VELARÉ / LA ESENCIA DE LO EXTRAORDINARIO</div>
+    </section>
+
+    <section class="experience-strip"><span>✦ SELECCIÓN DE FRAGANCIAS</span><span>✦ ESENCIAS CON PERSONALIDAD</span><span>✦ UNA HUELLA INOLVIDABLE</span></section>
+
+    <section class="families section-pad" id="familias">
+      <div class="section-heading family-heading"><div><p class="eyebrow">UN UNIVERSO DE SENSACIONES</p><h2>Explora por familia olfativa</h2></div><p>Encuentra el aroma<br>que habla de ti.</p></div>
+      <div class="family-grid">
+        <button class="family-card" data-family="Oud & Maderas"><img src="assets/familia-amaderados.jpg" alt="Maderas de oud, sándalo y resinas amaderadas"><span class="family-number">01</span><strong>Oud &amp; Maderas</strong><span class="family-arrow">↗</span></button>
+        <button class="family-card" data-family="Dulces & Ámbar"><img src="assets/familia-dulces-ambar.jpg" alt="Resinas de ámbar dorado, vainilla y acordes dulces"><span class="family-number">02</span><strong>Dulces &amp; Ámbar</strong><span class="family-arrow">↗</span></button>
+        <button class="family-card" data-family="Especiados"><img src="assets/familia-especiados.jpg" alt="Canela, anís estrellado y especias aromáticas"><span class="family-number">03</span><strong>Especiados</strong><span class="family-arrow">↗</span></button>
+        <button class="family-card" data-family="Frescos & Cítricos"><img src="assets/familia-frescos-citricos.jpg" alt="Limones, cítricos frescos y hojas verdes"><span class="family-number">04</span><strong>Frescos &amp; Cítricos</strong><span class="family-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="products section-pad" id="catalogo">
+      <div class="section-heading"><div><p class="eyebrow">LOS FAVORITOS DE VELARÉ</p><h2>Nuestra colección</h2></div><p class="catalog-intro">Cada fragancia tiene su propia personalidad.<br>Encuentra la tuya.</p></div>
+      <div class="filter-row"><span id="filterLabel">Mostrando toda la colección</span><button class="clear-filter" id="clearFilter">Ver todos</button></div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <p class="catalog-note">¿No encuentras el precio o la referencia que buscas? Escríbenos para confirmar disponibilidad.</p>
+    </section>
+
+    <section class="brand-story" id="nosotros"><div class="story-image"><img src="assets/velare-boutique.png" alt="Concepto visual de la boutique Velaré Parfum con exhibidores de perfumes, detalles dorados y tonos borgoña"></div><div class="story-copy"><p class="eyebrow">VELARÉ PARFUM · NUESTRA ESENCIA</p><h2>Más que un aroma,<br><em>una forma de permanecer.</em></h2><p>En Velaré creemos que una fragancia es mucho más que un perfume: es identidad, memoria y expresión. Seleccionamos aromas que invitan a descubrir nuevas sensaciones y a dejar una huella propia.</p><p class="story-signature">El arte de dejar huella.</p><a class="button button-outline" href="#catalogo">Descubre nuestra colección <span>↗</span></a></div></section>
+
+    <section class="guide section-pad" id="guia"><p class="eyebrow">ENCUENTRA TU FIRMA OLFATIVA</p><h2>¿Qué aroma va contigo?</h2><p>Si prefieres los aromas cálidos, las notas dulces, las especias o la frescura cítrica, explora nuestras familias y descubre por dónde empezar.</p><div class="guide-links"><a href="#familias">Explorar familias olfativas ↗</a><a href="#contacto">Solicitar asesoría ↗</a></div></section>
+  </main>
+
+    <section class="contact-section section-pad" id="contacto">
+      <div class="contact-intro">
+        <p class="eyebrow">ESTAMOS PARA ACOMPAÑARTE</p>
+        <h2>Conversemos sobre<br><em>tu próxima esencia.</em></h2>
+        <p>¿Tienes dudas sobre una fragancia, quieres conocer disponibilidad o necesitas una recomendación? Déjanos tus datos y cuéntanos cómo podemos ayudarte.</p>
+        <div class="contact-detail"><span>✦</span><div><strong>Atención personalizada</strong><small>Te contactaremos usando los datos que nos compartas.</small></div></div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <p class="eyebrow">CONTACTO VELARÉ</p>
+        <h3>Déjanos tus datos</h3>
+        <label>Nombre completo<input name="name" type="text" autocomplete="name" placeholder="¿Cómo te llamas?" required></label>
+        <label>Correo electrónico<input name="email" type="email" autocomplete="email" placeholder="nombre@correo.com" required></label>
+        <label>Número telefónico<input name="phone" type="tel" autocomplete="tel" placeholder="Tu número de contacto" required></label>
+        <label>¿En qué podemos ayudarte?<textarea name="message" rows="4" placeholder="Cuéntanos qué fragancia buscas o qué consulta tienes..."></textarea></label>
+        <button class="button button-dark" type="submit">Enviar mis datos <span>↗</span></button>
+        <p class="contact-confirmation" id="contactConfirmation" role="status" aria-live="polite"></p>
+        <p class="contact-privacy">Tus datos se utilizarán únicamente para responder tu consulta. Formulario de demostración: requiere conectar un servicio de correo para recibir los mensajes.</p>
+      </form>
+    </section>
+
+  <footer><div class="footer-brand"><a class="brand brand-light" href="#inicio"><span>VELARÉ</span><small>PARFUM</small></a><p>El arte de dejar huella.</p></div><div class="footer-links"><a href="#nosotros">Nosotros</a><a href="#catalogo">Catálogo</a><a href="#contacto">Contacto</a></div><p class="footer-signature">VELARÉ PARFUM</p><small class="copyright">© 2026 Velaré Parfum. Todos los derechos reservados.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrito de compras" aria-hidden="true"><div class="drawer-heading"><div><p class="eyebrow">TU SELECCIÓN</p><h2>Carrito</h2></div><button class="close-button" id="cartClose" aria-label="Cerrar carrito">×</button></div><div class="cart-items" id="cartItems"><p class="empty-cart">Tu carrito está esperando una esencia especial.</p></div><div class="cart-summary"><div><span>Subtotal</span><strong id="cartSubtotal">$0</strong></div><p>El costo y la forma de entrega se confirman al coordinar tu pedido.</p><button class="button button-dark checkout-button" id="checkoutButton">Continuar con mi compra <span>↗</span></button></div></aside>
+
+  <div class="modal-backdrop" id="productModal"><div class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="close-button modal-close" id="modalClose" aria-label="Cerrar">×</button><img id="modalImage" src="" alt=""><div class="modal-copy"><p class="eyebrow">VELARÉ PARFUM · DETALLE DE FRAGANCIA</p><p class="modal-family" id="modalFamily"></p><h2 id="modalTitle"></h2><p class="modal-notes" id="modalNotes"></p><p id="modalDescription"></p><p class="modal-format" id="modalFormat"></p><strong class="modal-price" id="modalPrice"></strong><button class="button button-dark" id="modalAdd">Agregar al carrito <span>+</span></button></div></div></div>
+
+  <div class="modal-backdrop" id="checkoutModal"><form class="checkout-modal" id="checkoutForm"><button type="button" class="close-button modal-close" id="checkoutClose" aria-label="Cerrar">×</button><p class="eyebrow">UN ÚLTIMO DETALLE</p><h2>Finaliza tu pedido</h2><p class="checkout-lead">Déjanos tus datos y selecciona cómo prefieres coordinar el pago.</p><label>Nombre completo<input name="customer" required placeholder="Tu nombre"></label><label>Teléfono de contacto<input name="phone" required type="tel" placeholder="Tu número de teléfono"></label><label>Correo electrónico<input name="email" type="email" placeholder="tu@correo.com"></label><label>Dirección o método de entrega<input name="address" placeholder="Dirección / recoger / coordinar"></label><label>Método de pago<select name="payment" required><option value="">Selecciona una opción</option><option>Transferencia bancaria (datos por confirmar)</option><option>Tarjeta mediante enlace de pago (por coordinar)</option><option>Coordinar otro método con Velaré</option></select></label><div class="checkout-total"><span>Total estimado</span><strong id="checkoutTotal">$0</strong></div><p class="payment-note">Este sitio es una demostración: no se realiza ningún cobro ni se guardan datos bancarios. El método de pago se confirma directamente con Velaré Parfum.</p><button class="button button-dark" type="submit">Enviar solicitud de pedido <span>↗</span></button></form></div>
+  <div class="modal-backdrop" id="thankYouModal"><div class="thankyou-modal"><span class="thankyou-mark">V</span><p class="eyebrow">VELARÉ PARFUM</p><h2>Gracias por tu compra.</h2><p id="thankYouMessage">Tu solicitud de pedido ha sido preparada. Nos pondremos en contacto para confirmar disponibilidad, entrega y pago.</p><button class="button button-dark" id="thankYouClose">Seguir explorando <span>↗</span></button></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body></html>
